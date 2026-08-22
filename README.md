@@ -5,7 +5,7 @@
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/information-systems/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Finformation--systems-blue?logo=github)](https://github.com/dmccreary/information-systems)
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
-[![Uses Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/claude-skills)
+[![Uses Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
 [![p5.js](https://img.shields.io/badge/p5.js-ED225D?logo=p5.js&logoColor=white)](https://p5js.org/)
 [![vis-network](https://img.shields.io/badge/vis--network-22A7F0)](https://visjs.org/)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -19,7 +19,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/information-syst
 
 This is an interactive, AI-generated **intelligent textbook on Information Systems**, designed for college undergraduate students in Information Systems, Information Technology, Business Analytics, Computer Information Systems, and related computing-and-business disciplines. The course is aligned to the **ABET Computing Accreditation Commission (CAC) Information Systems program criteria** and is suitable for sophomore- or junior-level coursework.
 
-The textbook covers the foundations of information systems — application development, data management, IS project management, networks and telecommunications for business, security of information assets, and the role of IS in organizations. Built with MkDocs and the Material theme, it incorporates a learning graph of concept dependencies, interactive MicroSims (p5.js and vis-network), and AI-assisted content generation curated through [Claude Skills](https://github.com/dmccreary/claude-skills).
+The textbook covers the foundations of information systems — application development, data management, IS project management, networks and telecommunications for business, security of information assets, and the role of IS in organizations. Built with MkDocs and the Material theme, it incorporates a learning graph of concept dependencies, interactive MicroSims (p5.js and vis-network), and AI-assisted content generation curated through [Claude Skills](https://github.com/dmccreary/ibook-skills).
 
 Learning outcomes follow Bloom's Taxonomy (2001 revision), and the concept dependency graph ensures proper prerequisite sequencing across the entire textbook. This makes the project a Level 2+ intelligent textbook with interactive elements that help students connect business context to technical foundations.
 
@@ -163,7 +163,7 @@ This project stands on the shoulders of the open source community:
 - **[vis-network](https://visjs.org/)** — Network visualization library powering the learning graph viewer
 - **[Python](https://www.python.org/)** — Learning graph validation and analysis scripts
 - **[Claude AI](https://claude.ai)** by Anthropic — AI-assisted content generation
-- **[Claude Skills](https://github.com/dmccreary/claude-skills)** — Reusable skills for textbook generation
+- **[Claude Skills](https://github.com/dmccreary/ibook-skills)** — Reusable skills for textbook generation
 - **[GitHub Pages](https://pages.github.com/)** — Free hosting for the published site
 
 The course design follows guidance from the **ABET Computing Accreditation Commission** Information Systems program criteria and **Bloom's Taxonomy (2001 revision)**.
