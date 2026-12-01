@@ -1,7 +1,7 @@
 ---
 title: Library System Use Case Diagram
 description: An interactive UML use-case diagram for a small public library system, with actors (Patron, Librarian, Payment Gateway), use cases, and toggleable «include»/«extend» relationships.
-image: /sims/library-use-case-diagram/library-use-case-diagram.png
+image: sims/library-use-case-diagram/library-use-case-diagram.png
 og:image: /sims/library-use-case-diagram/library-use-case-diagram.png
 twitter:image: /sims/library-use-case-diagram/library-use-case-diagram.png
 status: implemented

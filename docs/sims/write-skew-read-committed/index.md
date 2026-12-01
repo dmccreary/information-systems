@@ -1,7 +1,7 @@
 ---
 title: Write Skew Under Read Committed Isolation
 description: A step-through of two concurrent database transactions that trigger a write-skew anomaly under Read Committed isolation, with a Serializable replay that prevents the anomaly.
-image: /sims/write-skew-read-committed/write-skew-read-committed.png
+image: sims/write-skew-read-committed/write-skew-read-committed.png
 og:image: /sims/write-skew-read-committed/write-skew-read-committed.png
 twitter:image: /sims/write-skew-read-committed/write-skew-read-committed.png
 status: implemented

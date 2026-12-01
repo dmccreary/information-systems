@@ -1,7 +1,7 @@
 ---
 title: As-Is vs To-Be Automation Comparison
 description: A side-by-side comparison of manual, RPA, and workflow-automation versions of the same employee onboarding process, with cycle-time bars, handoff counts, and Lean-waste highlights.
-image: /sims/as-is-to-be-automation-comparison/as-is-to-be-automation-comparison.png
+image: sims/as-is-to-be-automation-comparison/as-is-to-be-automation-comparison.png
 og:image: /sims/as-is-to-be-automation-comparison/as-is-to-be-automation-comparison.png
 twitter:image: /sims/as-is-to-be-automation-comparison/as-is-to-be-automation-comparison.png
 status: implemented

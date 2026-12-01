@@ -1,7 +1,7 @@
 ---
 title: API Gateway Request Flow
 description: An interactive vis-network diagram showing how an API gateway routes client requests to backend microservices and applies cross-cutting concerns (auth, rate limit, route, log).
-image: /sims/api-gateway-flow/api-gateway-flow.png
+image: sims/api-gateway-flow/api-gateway-flow.png
 og:image: /sims/api-gateway-flow/api-gateway-flow.png
 twitter:image: /sims/api-gateway-flow/api-gateway-flow.png
 status: implemented

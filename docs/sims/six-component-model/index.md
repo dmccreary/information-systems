@@ -1,7 +1,7 @@
 ---
 title: Six-Component Model of an Information System
 description: Interactive K6 graph showing the six components of an information system, with three real-world scenarios that map the same six roles onto very different organizational tasks.
-image: six-component-model.png
+image: sims/six-component-model/six-component-model.png
 og:image: six-component-model.png
 status: implemented
 library: vis-network
@@ -99,4 +99,4 @@ each of the six roles.
 
 - [Chapter 1: Foundations of Information Systems](../../chapters/01-foundations/index.md)
 - [Knowledge Triangle MicroSim](../knowledge-triangle/index.md)
-- [DIKI Hierarchy MicroSim](../diki-hierarchy/index.md)
+- [DIKI Hierarchy MicroSim](../diki-pyramid/index.md)

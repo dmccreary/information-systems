@@ -1,7 +1,7 @@
 ---
 title: Loan Application State Diagram
 description: An interactive UML state machine for a loan application lifecycle, with a play-through demo and a toggle that highlights invalid (forbidden) transitions.
-image: /sims/loan-application-state-diagram/loan-application-state-diagram.png
+image: sims/loan-application-state-diagram/loan-application-state-diagram.png
 og:image: /sims/loan-application-state-diagram/loan-application-state-diagram.png
 twitter:image: /sims/loan-application-state-diagram/loan-application-state-diagram.png
 status: implemented

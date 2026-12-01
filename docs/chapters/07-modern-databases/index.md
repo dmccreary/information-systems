@@ -296,7 +296,7 @@ The footgun in document databases is the missing schema. Without a schema, the a
 
 A **graph database** stores nodes (entities) and edges (relationships between them) as first-class citizens, with both nodes and edges carrying properties. Graph databases excel at queries about *paths* — friends of friends, shortest route, fraud rings, knowledge graph traversals — that require chained JOINs in a relational database and become unfeasible at scale. The major systems include Neo4j, Amazon Neptune, ArangoDB, and TigerGraph, and the dominant query languages are Cypher, Gremlin, and the recently-standardized GQL.
 
-We will return to graph databases in depth in [Chapter 24: Graph Databases and Enterprise Knowledge Graphs](../24-graph-databases/index.md), where they are central to the book's thesis about the *Enterprise Nervous System*. For now, recognize the category, recognize the names, and trust that the chapter on graphs is going to be one of the most fun in the book.
+We will return to graph databases in depth in [Chapter 24: Graph Databases and Enterprise Knowledge Graphs](../24-knowledge-graphs/index.md), where they are central to the book's thesis about the *Enterprise Nervous System*. For now, recognize the category, recognize the names, and trust that the chapter on graphs is going to be one of the most fun in the book.
 
 ## CAP Theorem: You Cannot Have Everything
 

@@ -1,7 +1,7 @@
 ---
 title: Zero Trust vs Castle-and-Moat
 description: A side-by-side comparison of perimeter security (castle-and-moat) vs zero trust, with simulations of compromised credentials and unhealthy devices to show the blast-radius difference.
-image: /sims/zero-trust-vs-castle-moat/zero-trust-vs-castle-moat.png
+image: sims/zero-trust-vs-castle-moat/zero-trust-vs-castle-moat.png
 og:image: /sims/zero-trust-vs-castle-moat/zero-trust-vs-castle-moat.png
 twitter:image: /sims/zero-trust-vs-castle-moat/zero-trust-vs-castle-moat.png
 status: implemented

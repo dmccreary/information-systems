@@ -1,7 +1,7 @@
 ---
 title: Project Triangle (Scope, Time, Cost)
 description: An interactive project triangle showing the scope/time/cost tradeoff with a quality indicator at the center, three locks, and three real-world preset scenarios.
-image: /sims/project-triangle/project-triangle.png
+image: sims/project-triangle/project-triangle.png
 og:image: /sims/project-triangle/project-triangle.png
 twitter:image: /sims/project-triangle/project-triangle.png
 status: implemented

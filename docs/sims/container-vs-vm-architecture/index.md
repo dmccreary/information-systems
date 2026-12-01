@@ -1,7 +1,7 @@
 ---
 title: Container vs Virtual Machine Architecture
 description: A side-by-side comparison of VM and container architecture stacks with a scale-up button and a shared-kernel highlight that surfaces the isolation/density tradeoff.
-image: /sims/container-vs-vm-architecture/container-vs-vm-architecture.png
+image: sims/container-vs-vm-architecture/container-vs-vm-architecture.png
 og:image: /sims/container-vs-vm-architecture/container-vs-vm-architecture.png
 twitter:image: /sims/container-vs-vm-architecture/container-vs-vm-architecture.png
 status: implemented

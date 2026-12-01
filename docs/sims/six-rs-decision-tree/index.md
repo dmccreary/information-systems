@@ -1,7 +1,7 @@
 ---
 title: Six Rs Cloud Migration Decision Tree
 description: An interactive decision tree for choosing one of the Six Rs (Retire, Repurchase, Refactor, Replatform, Rehost, Retain) for a cloud migration workload, with worked examples.
-image: /sims/six-rs-decision-tree/six-rs-decision-tree.png
+image: sims/six-rs-decision-tree/six-rs-decision-tree.png
 og:image: /sims/six-rs-decision-tree/six-rs-decision-tree.png
 twitter:image: /sims/six-rs-decision-tree/six-rs-decision-tree.png
 status: implemented

@@ -1,7 +1,7 @@
 ---
 title: STRIDE Threat Model Overlay
 description: An interactive STRIDE threat model overlaid on a small web application's data-flow diagram. Click any element to see applicable threats and recommended mitigations.
-image: /sims/stride-threat-model-overlay/stride-threat-model-overlay.png
+image: sims/stride-threat-model-overlay/stride-threat-model-overlay.png
 og:image: /sims/stride-threat-model-overlay/stride-threat-model-overlay.png
 twitter:image: /sims/stride-threat-model-overlay/stride-threat-model-overlay.png
 status: implemented

@@ -1,7 +1,7 @@
 ---
 title: The Scrum Sprint Cycle
 description: An animated circular Scrum sprint diagram with daily standup ticks, sprint planning, review, retrospective events, and dysfunction warnings for each event.
-image: /sims/scrum-sprint-cycle/scrum-sprint-cycle.png
+image: sims/scrum-sprint-cycle/scrum-sprint-cycle.png
 og:image: /sims/scrum-sprint-cycle/scrum-sprint-cycle.png
 twitter:image: /sims/scrum-sprint-cycle/scrum-sprint-cycle.png
 status: implemented

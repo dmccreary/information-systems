@@ -1,7 +1,7 @@
 ---
 title: Build vs Buy vs SaaS Decision Flow
 description: An interactive decision tree that walks through the four key questions IS leaders use to choose between Building, Buying, and Subscribing to SaaS for any given capability.
-image: /sims/build-buy-saas-decision/build-buy-saas-decision.png
+image: sims/build-buy-saas-decision/build-buy-saas-decision.png
 og:image: /sims/build-buy-saas-decision/build-buy-saas-decision.png
 twitter:image: /sims/build-buy-saas-decision/build-buy-saas-decision.png
 status: implemented

@@ -1,7 +1,7 @@
 ---
 title: Enterprise Systems Landscape with ERP at the Center
 description: An interactive hub-and-spoke diagram of the enterprise systems landscape with ERP as the system of record, surrounded by CRM, SCM, HRIS, Payroll, Procurement, and BI satellites.
-image: /sims/enterprise-systems-landscape/enterprise-systems-landscape.png
+image: sims/enterprise-systems-landscape/enterprise-systems-landscape.png
 og:image: /sims/enterprise-systems-landscape/enterprise-systems-landscape.png
 twitter:image: /sims/enterprise-systems-landscape/enterprise-systems-landscape.png
 status: implemented

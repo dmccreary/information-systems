@@ -1,7 +1,7 @@
 ---
 title: IS Executive Roles and Reporting Relationships
 description: An interactive org chart of the four IS C-suite roles (CIO, CTO, CDO, CISO) plus supporting professional roles, with a toggle that compares two reporting structures and their separation-of-duties tradeoffs.
-image: /sims/is-executive-roles/is-executive-roles.png
+image: sims/is-executive-roles/is-executive-roles.png
 og:image: /sims/is-executive-roles/is-executive-roles.png
 twitter:image: /sims/is-executive-roles/is-executive-roles.png
 status: implemented

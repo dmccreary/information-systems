@@ -1,7 +1,7 @@
 ---
 title: Gantt Chart with Critical Path Highlighted
 description: An interactive 12-week Gantt chart for a CRM rollout with the critical path highlighted in magenta, non-critical tasks in emerald, and a toggle to visualize slack.
-image: /sims/gantt-with-critical-path/gantt-with-critical-path.png
+image: sims/gantt-with-critical-path/gantt-with-critical-path.png
 og:image: /sims/gantt-with-critical-path/gantt-with-critical-path.png
 twitter:image: /sims/gantt-with-critical-path/gantt-with-critical-path.png
 status: implemented

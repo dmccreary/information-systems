@@ -1,7 +1,7 @@
 ---
 title: Information Systems
 description: An ABET CAC-aligned, AI-forward intelligent textbook on Information Systems for college sophomores and juniors — from "what is data?" to "what is an Enterprise Nervous System?"
-image: /information-systems/img/cover.png
+image: img/cover.png
 og:image: /information-systems/img/cover.png
 twitter:image: /information-systems/img/cover.png
 hide:

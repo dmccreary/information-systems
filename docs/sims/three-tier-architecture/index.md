@@ -1,7 +1,7 @@
 ---
 title: Three-Tier Architecture
 description: An animated three-tier architecture diagram with a Trace-a-Request button that walks a request through Presentation, Application, and Data tiers and back, with three example workloads.
-image: /sims/three-tier-architecture/three-tier-architecture.png
+image: sims/three-tier-architecture/three-tier-architecture.png
 og:image: /sims/three-tier-architecture/three-tier-architecture.png
 twitter:image: /sims/three-tier-architecture/three-tier-architecture.png
 status: implemented

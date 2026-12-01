@@ -1,7 +1,7 @@
 ---
 title: Technical Debt Feedback Loop
 description: An interactive causal-loop diagram showing the reinforcing feedback that turns technical debt into a doom loop, with three leverage-point interventions that turn it into a controllable system.
-image: /sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
+image: sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
 og:image: /sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
 twitter:image: /sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
 status: implemented

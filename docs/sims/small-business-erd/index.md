@@ -1,7 +1,7 @@
 ---
 title: Small Business ERD
 description: An interactive entity-relationship diagram for a small e-commerce business with Customer, Order, OrderLine, Product, and Supplier entities, plus a normal-forms watch-out toggle.
-image: /sims/small-business-erd/small-business-erd.png
+image: sims/small-business-erd/small-business-erd.png
 og:image: /sims/small-business-erd/small-business-erd.png
 twitter:image: /sims/small-business-erd/small-business-erd.png
 status: implemented

@@ -1,7 +1,7 @@
 ---
 title: Modern Enterprise Network Topology
 description: An interactive enterprise network topology with three sites (HQ, Branch, Plant), SD-WAN, MPLS, broadband, LTE failover, AWS Direct Connect, SaaS, and a VPN tunnel. Trace packets and simulate a link failure.
-image: /sims/enterprise-network-topology/enterprise-network-topology.png
+image: sims/enterprise-network-topology/enterprise-network-topology.png
 og:image: /sims/enterprise-network-topology/enterprise-network-topology.png
 twitter:image: /sims/enterprise-network-topology/enterprise-network-topology.png
 status: implemented

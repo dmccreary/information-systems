@@ -1,7 +1,7 @@
 ---
 title: Mobile-First Responsive Breakpoints
 description: An interactive demo where dragging a viewport handle reflows a layout across four canonical responsive breakpoints, with device presets and CSS media-query disclosure.
-image: /sims/responsive-breakpoints-demo/responsive-breakpoints-demo.png
+image: sims/responsive-breakpoints-demo/responsive-breakpoints-demo.png
 og:image: /sims/responsive-breakpoints-demo/responsive-breakpoints-demo.png
 twitter:image: /sims/responsive-breakpoints-demo/responsive-breakpoints-demo.png
 status: implemented

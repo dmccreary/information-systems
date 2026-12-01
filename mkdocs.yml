@@ -8,12 +8,22 @@ repo_name: 'GitHub Repo'
 repo_url: 'https://github.com/dmccreary/information-systems'
 edit_uri: 'blob/main/docs'
 
+# MkDocs-only guard: log a warning when someone previews this book with
+# `mkdocs serve`. Zensical never loads `hooks:` entries, and the hook stays
+# silent on `mkdocs build`, so `mkdocs build --strict` is unaffected. Remove
+# this once MkDocs is retired for this project.
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
 # Copyright
 copyright: 'Copyright &copy; 2026 Dan McCreary'
 
 # Theme configuration
 theme:
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material itself ignores this key (harmless under the old builder).
+  variant: classic
   custom_dir: overrides
   static_templates:
     - 404.html
@@ -262,7 +272,6 @@ nav:
 
   - FAQ: faq.md
   - Glossary: glossary.md
-  - References: references.md
   - Instructor's Guide: instructors-guide/index.md
   - License: license.md
   - Contact: contact.md

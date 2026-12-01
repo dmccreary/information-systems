@@ -1,7 +1,7 @@
 ---
 title: CI/CD Pipeline
 description: An interactive p5.js animation of a modern CI/CD pipeline with nine stages, a failure-injection control, and a toggle between continuous delivery (manual gate) and continuous deployment (no gate).
-image: /sims/cicd-pipeline/cicd-pipeline.png
+image: sims/cicd-pipeline/cicd-pipeline.png
 og:image: /sims/cicd-pipeline/cicd-pipeline.png
 twitter:image: /sims/cicd-pipeline/cicd-pipeline.png
 status: implemented

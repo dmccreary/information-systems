@@ -1,7 +1,7 @@
 ---
 title: Cloud Shared Responsibility Stack
 description: An interactive visualization of customer-vs-provider responsibility across On-Premises, IaaS, PaaS, SaaS, and FaaS, with hover details and a billing-view toggle.
-image: /sims/cloud-shared-responsibility-stack/cloud-shared-responsibility-stack.png
+image: sims/cloud-shared-responsibility-stack/cloud-shared-responsibility-stack.png
 og:image: /sims/cloud-shared-responsibility-stack/cloud-shared-responsibility-stack.png
 twitter:image: /sims/cloud-shared-responsibility-stack/cloud-shared-responsibility-stack.png
 status: implemented

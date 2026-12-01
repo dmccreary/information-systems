@@ -1,7 +1,7 @@
 ---
 title: Place Order Sequence Diagram
 description: A UML sequence diagram for the Place Order use case across five participants, with both branches of an alt combined fragment, optional timing budgets, and a play-through animation.
-image: /sims/place-order-sequence-diagram/place-order-sequence-diagram.png
+image: sims/place-order-sequence-diagram/place-order-sequence-diagram.png
 og:image: /sims/place-order-sequence-diagram/place-order-sequence-diagram.png
 twitter:image: /sims/place-order-sequence-diagram/place-order-sequence-diagram.png
 status: implemented

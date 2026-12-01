@@ -1,7 +1,7 @@
 ---
 title: Insurance Claims Journey Map
 description: An interactive journey map for an insurance claims process across five stages, with two contrasting personas, an emotion curve, pain points, opportunities, and an underlying-systems overlay.
-image: /sims/journey-map-claims-process/journey-map-claims-process.png
+image: sims/journey-map-claims-process/journey-map-claims-process.png
 og:image: /sims/journey-map-claims-process/journey-map-claims-process.png
 twitter:image: /sims/journey-map-claims-process/journey-map-claims-process.png
 status: implemented

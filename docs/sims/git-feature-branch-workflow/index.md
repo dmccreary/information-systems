@@ -1,7 +1,7 @@
 ---
 title: Feature-Branch Git Workflow
 description: An interactive vis-network visualization of a feature-branch Git workflow — branch creation, commits, pull request, code review, fix-up commits, CI, approval, merge, and deployment.
-image: /sims/git-feature-branch-workflow/git-feature-branch-workflow.png
+image: sims/git-feature-branch-workflow/git-feature-branch-workflow.png
 og:image: /sims/git-feature-branch-workflow/git-feature-branch-workflow.png
 twitter:image: /sims/git-feature-branch-workflow/git-feature-branch-workflow.png
 status: implemented

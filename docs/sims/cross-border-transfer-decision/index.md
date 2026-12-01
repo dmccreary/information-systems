@@ -1,7 +1,7 @@
 ---
 title: Cross-Border Data Transfer Decision Tree
 description: An interactive GDPR decision tree for cross-border personal-data transfers, including adequacy decisions, BCRs, SCCs with Transfer Impact Assessments, supplementary measures, and Article 49 derogations.
-image: /sims/cross-border-transfer-decision/cross-border-transfer-decision.png
+image: sims/cross-border-transfer-decision/cross-border-transfer-decision.png
 og:image: /sims/cross-border-transfer-decision/cross-border-transfer-decision.png
 twitter:image: /sims/cross-border-transfer-decision/cross-border-transfer-decision.png
 status: implemented

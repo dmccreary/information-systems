@@ -1,7 +1,7 @@
 ---
 title: EVM Cost and Schedule Variance Visualization
 description: An interactive Chart.js visualization of Earned Value Management — PV, EV, AC curves with live-computed CV, SV, CPI, SPI, and EAC at any month, across three project-health scenarios.
-image: /sims/evm-variance-visualization/evm-variance-visualization.png
+image: sims/evm-variance-visualization/evm-variance-visualization.png
 og:image: /sims/evm-variance-visualization/evm-variance-visualization.png
 twitter:image: /sims/evm-variance-visualization/evm-variance-visualization.png
 status: implemented

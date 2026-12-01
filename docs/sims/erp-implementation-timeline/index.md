@@ -1,7 +1,7 @@
 ---
 title: ERP Implementation Timeline with Cutover
 description: A 24-month ERP implementation timeline showing the seven phases, an expanded 96-hour cutover window, and a Big Bang vs Phased rollout toggle.
-image: /sims/erp-implementation-timeline/erp-implementation-timeline.png
+image: sims/erp-implementation-timeline/erp-implementation-timeline.png
 og:image: /sims/erp-implementation-timeline/erp-implementation-timeline.png
 twitter:image: /sims/erp-implementation-timeline/erp-implementation-timeline.png
 status: implemented

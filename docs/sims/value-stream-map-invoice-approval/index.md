@@ -1,7 +1,7 @@
 ---
 title: Value Stream Map — Invoice Approval
 description: An interactive Lean Value Stream Map for an invoice-approval process showing process boxes, queue inventories, value-added vs non-value-added time, and a before/after Lean improvement toggle.
-image: /sims/value-stream-map-invoice-approval/value-stream-map-invoice-approval.png
+image: sims/value-stream-map-invoice-approval/value-stream-map-invoice-approval.png
 og:image: /sims/value-stream-map-invoice-approval/value-stream-map-invoice-approval.png
 twitter:image: /sims/value-stream-map-invoice-approval/value-stream-map-invoice-approval.png
 status: implemented

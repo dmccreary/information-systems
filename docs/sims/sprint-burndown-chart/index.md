@@ -1,7 +1,7 @@
 ---
 title: Sprint Burndown Chart (Ideal vs Actual)
 description: An interactive Chart.js sprint burndown showing ideal vs actual progress, with annotated blockers, scope-change events, and a velocity-based forecast for the next sprint.
-image: /sims/sprint-burndown-chart/sprint-burndown-chart.png
+image: sims/sprint-burndown-chart/sprint-burndown-chart.png
 og:image: /sims/sprint-burndown-chart/sprint-burndown-chart.png
 twitter:image: /sims/sprint-burndown-chart/sprint-burndown-chart.png
 status: implemented

@@ -1,7 +1,7 @@
 ---
 title: Privacy & Compliance Regulatory Landscape
 description: An interactive 2D map of the major privacy and compliance regimes (GDPR, CCPA/CPRA, HIPAA, SOX, PCI-DSS, PIPL, LGPD, PIPEDA), with hover details and a filter that highlights which apply to a given data type.
-image: /sims/privacy-regulatory-landscape/privacy-regulatory-landscape.png
+image: sims/privacy-regulatory-landscape/privacy-regulatory-landscape.png
 og:image: /sims/privacy-regulatory-landscape/privacy-regulatory-landscape.png
 twitter:image: /sims/privacy-regulatory-landscape/privacy-regulatory-landscape.png
 status: implemented

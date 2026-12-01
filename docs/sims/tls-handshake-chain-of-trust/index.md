@@ -1,7 +1,7 @@
 ---
 title: TLS Handshake and the Chain of Trust
 description: A step-through TLS 1.3 handshake animation with a certificate chain panel, MITM and expired-certificate failure modes, and an attacker-view of the encrypted bytes.
-image: /sims/tls-handshake-chain-of-trust/tls-handshake-chain-of-trust.png
+image: sims/tls-handshake-chain-of-trust/tls-handshake-chain-of-trust.png
 og:image: /sims/tls-handshake-chain-of-trust/tls-handshake-chain-of-trust.png
 twitter:image: /sims/tls-handshake-chain-of-trust/tls-handshake-chain-of-trust.png
 status: implemented

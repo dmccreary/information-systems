@@ -1,7 +1,7 @@
 ---
 title: Normalization Journey 1NF to 3NF
 description: A four-step walk-through of database normalization from a denormalized table through 1NF, 2NF, and 3NF, with the violation, anomaly, and structural fix at each step.
-image: /sims/normalization-journey-1nf-to-3nf/normalization-journey-1nf-to-3nf.png
+image: sims/normalization-journey-1nf-to-3nf/normalization-journey-1nf-to-3nf.png
 og:image: /sims/normalization-journey-1nf-to-3nf/normalization-journey-1nf-to-3nf.png
 twitter:image: /sims/normalization-journey-1nf-to-3nf/normalization-journey-1nf-to-3nf.png
 status: implemented

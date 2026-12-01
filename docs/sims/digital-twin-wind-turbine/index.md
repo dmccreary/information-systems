@@ -1,7 +1,7 @@
 ---
 title: Digital Twin of a Wind Turbine
 description: An interactive digital twin demo with a physical turbine, live-data dials on the virtual twin, a wind-speed slider, a predictive-maintenance simulation, and a data-path overlay.
-image: /sims/digital-twin-wind-turbine/digital-twin-wind-turbine.png
+image: sims/digital-twin-wind-turbine/digital-twin-wind-turbine.png
 og:image: /sims/digital-twin-wind-turbine/digital-twin-wind-turbine.png
 twitter:image: /sims/digital-twin-wind-turbine/digital-twin-wind-turbine.png
 status: implemented

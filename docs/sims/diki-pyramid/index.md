@@ -1,7 +1,7 @@
 ---
 title: DIKI Hierarchy Interactive Pyramid
 description: An interactive four-level pyramid visualizing the Data, Information, Knowledge, and Insight hierarchy with a hospital-patient example at every layer.
-image: /sims/diki-pyramid/diki-pyramid.png
+image: sims/diki-pyramid/diki-pyramid.png
 og:image: /sims/diki-pyramid/diki-pyramid.png
 twitter:image: /sims/diki-pyramid/diki-pyramid.png
 status: implemented

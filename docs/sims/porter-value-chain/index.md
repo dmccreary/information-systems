@@ -1,7 +1,7 @@
 ---
 title: Porter Value Chain with IS Overlay
 description: An interactive Porter value chain showing the five primary and four support activities, with example IS systems and metrics that change with the selected industry (manufacturing, retail bank, hospital).
-image: /sims/porter-value-chain/porter-value-chain.png
+image: sims/porter-value-chain/porter-value-chain.png
 og:image: /sims/porter-value-chain/porter-value-chain.png
 twitter:image: /sims/porter-value-chain/porter-value-chain.png
 status: implemented

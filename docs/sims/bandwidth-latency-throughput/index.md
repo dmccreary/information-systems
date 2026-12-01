@@ -1,7 +1,7 @@
 ---
 title: Bandwidth, Latency, and Throughput
 description: An interactive p5.js visualization of the relationship between bandwidth, latency, and throughput, with sliders, packet loss, and a TCP-collapse toggle to show why fat long-haul pipes underperform.
-image: /sims/bandwidth-latency-throughput/bandwidth-latency-throughput.png
+image: sims/bandwidth-latency-throughput/bandwidth-latency-throughput.png
 og:image: /sims/bandwidth-latency-throughput/bandwidth-latency-throughput.png
 twitter:image: /sims/bandwidth-latency-throughput/bandwidth-latency-throughput.png
 status: implemented

@@ -1,7 +1,7 @@
 ---
 title: Stakeholder Power-Interest Grid
 description: An interactive 2x2 stakeholder grid pre-populated with 12 IS-project stakeholders. Drag dots to reposition; click for engagement strategy. Includes a what-if scenario showing how a public incident shifts power and interest.
-image: /sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
+image: sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
 og:image: /sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
 twitter:image: /sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
 status: implemented

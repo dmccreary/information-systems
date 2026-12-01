@@ -1,7 +1,7 @@
 ---
 title: The Waterfall Model
 description: An interactive waterfall SDLC diagram with five descending phases, hover details, and a toggle that adds the "modified waterfall" feedback arrows.
-image: /sims/waterfall-model/waterfall-model.png
+image: sims/waterfall-model/waterfall-model.png
 og:image: /sims/waterfall-model/waterfall-model.png
 twitter:image: /sims/waterfall-model/waterfall-model.png
 status: implemented

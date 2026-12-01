@@ -1,7 +1,7 @@
 ---
 title: BPMN Order-to-Cash Process
 description: An interactive BPMN order-to-cash diagram with three lanes (Sales, Credit, Fulfillment), exclusive and parallel gateways, and a token-trace animation for both large and small orders.
-image: /sims/bpmn-order-to-cash/bpmn-order-to-cash.png
+image: sims/bpmn-order-to-cash/bpmn-order-to-cash.png
 og:image: /sims/bpmn-order-to-cash/bpmn-order-to-cash.png
 twitter:image: /sims/bpmn-order-to-cash/bpmn-order-to-cash.png
 status: implemented
