@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/information-systems/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Finformation--systems-blue?logo=github)](https://github.com/dmccreary/information-systems)
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -19,7 +20,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/information-syst
 
 This is an interactive, AI-generated **intelligent textbook on Information Systems**, designed for college undergraduate students in Information Systems, Information Technology, Business Analytics, Computer Information Systems, and related computing-and-business disciplines. The course is aligned to the **ABET Computing Accreditation Commission (CAC) Information Systems program criteria** and is suitable for sophomore- or junior-level coursework.
 
-The textbook covers the foundations of information systems — application development, data management, IS project management, networks and telecommunications for business, security of information assets, and the role of IS in organizations. Built with MkDocs and the Material theme, it incorporates a learning graph of concept dependencies, interactive MicroSims (p5.js and vis-network), and AI-assisted content generation curated through [Claude Skills](https://github.com/dmccreary/ibook-skills).
+The textbook covers the foundations of information systems — application development, data management, IS project management, networks and telecommunications for business, security of information assets, and the role of IS in organizations. Built with MkDocs and the Material theme (it also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it incorporates a learning graph of concept dependencies, interactive MicroSims (p5.js and vis-network), and AI-assisted content generation curated through [Claude Skills](https://github.com/dmccreary/ibook-skills).
 
 Learning outcomes follow Bloom's Taxonomy (2001 revision), and the concept dependency graph ensures proper prerequisite sequencing across the entire textbook. This makes the project a Level 2+ intelligent textbook with interactive elements that help students connect business context to technical foundations.
 
@@ -54,6 +55,7 @@ This project uses MkDocs with the Material theme:
 
 ```bash
 pip install mkdocs mkdocs-material
+pip install zensical   # the new, Rust-based builder
 ```
 
 ### Build and Serve Locally
@@ -62,6 +64,7 @@ Serve locally with live reload:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to [http://127.0.0.1:8000/information-systems/](http://127.0.0.1:8000/information-systems/).
@@ -70,15 +73,14 @@ Build the static site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Working with the Learning Graph
 
@@ -159,6 +161,7 @@ This project stands on the shoulders of the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library for interactive MicroSims
 - **[vis-network](https://visjs.org/)** — Network visualization library powering the learning graph viewer
 - **[Python](https://www.python.org/)** — Learning graph validation and analysis scripts
